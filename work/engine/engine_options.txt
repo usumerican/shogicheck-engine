@@ -1,0 +1,5 @@
+USI_Hash 64
+BookDir /book
+BookFile standard_book.db
+EvalDir /eval
+FV_SCALE 24
